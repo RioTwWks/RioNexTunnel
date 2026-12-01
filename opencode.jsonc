@@ -1,0 +1,23 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "watcher": {
+    "ignore": [
+      "secure_vpn_client/build/**",
+      "secure_vpn_client/.dart_tool/**",
+      "packages/v2ray_box/build/**",
+      "packages/v2ray_box/.dart_tool/**"
+    ]
+  },
+  "permission": {
+    "bash": {
+      "flutter analyze*": "allow",
+      "flutter test*": "allow",
+      "dart analyze*": "allow",
+      "dart format --output=none*": "allow",
+      "*setup-android-signing*": "deny",
+      "*setup-ios-signing*": "deny",
+      "*fetch_cores*": "ask",
+      "*package-release*": "ask"
+    }
+  }
+}
