@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Desktop proxy-mode disclaimer: per-app split tunneling is not available.
 class SplitTunnelDesktopBanner extends StatelessWidget {

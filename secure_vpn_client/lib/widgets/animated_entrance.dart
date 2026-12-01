@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// Fades and slides a child in when it first appears.
 class FadeSlideIn extends StatefulWidget {
