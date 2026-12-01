@@ -68,7 +68,7 @@ Security tests: [test/security_test.dart](test/security_test.dart), [../scripts/
 
 ## Developers / AI agents
 
-- [../.cursor/AGENTS.md](../.cursor/AGENTS.md)
+- [../AGENTS.md](../AGENTS.md)
 - [../docs/en/troubleshooting.md](../docs/en/troubleshooting.md)
 
 Core binaries (`xray`, `sing-box`, `geoip.dat`, `geosite.dat`) in `linux/runner/resources/` — **not in git**, installed via `fetch_cores.sh`.

@@ -21,7 +21,7 @@ git clone https://github.com/RioTwWks/Secure-Cross-Platform-VPN-Client.git
 cd Secure-Cross-Platform-VPN-Client/secure_vpn_client
 ```
 
-> Для AI-агентов Cursor см. [.cursor/AGENTS.md](../../.cursor/AGENTS.md).
+> Для AI-агентов см. [AGENTS.md](../../AGENTS.md).
 
 ## 2. Установка зависимостей
 

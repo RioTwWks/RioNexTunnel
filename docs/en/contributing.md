@@ -35,7 +35,6 @@ Optional, with VPN connected on Linux:
 
 - `secure_vpn_client/*/runner/resources/{xray,sing-box,geoip.dat,geosite.dat}`
 - `secure_vpn_client/assets/binaries/**` (except `.gitkeep`)
-- `.cursor/mcp.json` (local MCP config)
 - Secrets, API keys, personal subscription URLs
 
 ## Suggested change order
@@ -44,7 +43,7 @@ Optional, with VPN connected on Linux:
 2. Tests in `test/`
 3. Native code in `packages/v2ray_box/<platform>/` if needed
 4. Update troubleshooting / docs if a new failure mode appears
-5. Mark or add backlog items in [`.cursor/tasks.md`](../../.cursor/tasks.md)
+5. Mark or add backlog items in [`docs/agent/tasks.md`](../agent/tasks.md)
 
 ## Edit targets
 

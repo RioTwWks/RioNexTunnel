@@ -35,7 +35,6 @@ flutter test
 
 - `secure_vpn_client/*/runner/resources/{xray,sing-box,geoip.dat,geosite.dat}`
 - `secure_vpn_client/assets/binaries/**` (кроме `.gitkeep`)
-- `.cursor/mcp.json` (локальный MCP-конфиг)
 - Секреты, API-ключи, личные URL подписок
 
 ## Рекомендуемый порядок изменений
@@ -44,7 +43,7 @@ flutter test
 2. Тесты в `test/`
 3. При необходимости — native в `packages/v2ray_box/<platform>/`
 4. Обновить troubleshooting / docs при новом классе ошибок
-5. Отметить или добавить пункты в [`.cursor/tasks.md`](../../.cursor/tasks.md)
+5. Отметить или добавить пункты в [`docs/agent/tasks.md`](../agent/tasks.md)
 
 ## Куда править
 

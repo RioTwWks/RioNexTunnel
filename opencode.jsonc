@@ -8,16 +8,14 @@
       "packages/v2ray_box/.dart_tool/**"
     ]
   },
-  "permission": {
-    "bash": {
-      "flutter analyze*": "allow",
-      "flutter test*": "allow",
-      "dart analyze*": "allow",
-      "dart format --output=none*": "allow",
-      "*setup-android-signing*": "deny",
-      "*setup-ios-signing*": "deny",
-      "*fetch_cores*": "ask",
-      "*package-release*": "ask"
-    }
-  }
+  "permissions": [
+    { "action": "shell", "resource": "flutter analyze*", "effect": "allow" },
+    { "action": "shell", "resource": "flutter test*", "effect": "allow" },
+    { "action": "shell", "resource": "dart analyze*", "effect": "allow" },
+    { "action": "shell", "resource": "dart format --output=none*", "effect": "allow" },
+    { "action": "shell", "resource": "*setup-android-signing*", "effect": "deny" },
+    { "action": "shell", "resource": "*setup-ios-signing*", "effect": "deny" },
+    { "action": "shell", "resource": "*fetch_cores*", "effect": "ask" },
+    { "action": "shell", "resource": "*package-release*", "effect": "ask" }
+  ]
 }

@@ -42,4 +42,4 @@ Repository root: [README.md](../README.md) (EN) · [README_RU.md](../README_RU.m
 | RioNexGate pairing | [en/panel_pairing.md](en/panel_pairing.md) | [ru/panel_pairing.md](ru/panel_pairing.md) |
 | Contributing | [en/contributing.md](en/contributing.md) | [ru/contributing.md](ru/contributing.md) |
 
-For AI agents and contributors, see also [.cursor/AGENTS.md](../.cursor/AGENTS.md) (English).
+For AI agents and contributors, see also [AGENTS.md](../AGENTS.md) (English).

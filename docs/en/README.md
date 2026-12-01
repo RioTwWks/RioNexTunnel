@@ -79,7 +79,7 @@ Secure-Cross-Platform-VPN-Client/
 ├── scripts/                 # fetch_cores.sh, security_probe.sh
 ├── docs/en/                 # English documentation (this folder)
 ├── docs/ru/                 # Russian documentation
-└── .cursor/                 # Agent docs (AGENTS.md)
+└── AGENTS.md                # Agent instructions
 ```
 
 ---

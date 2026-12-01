@@ -26,7 +26,7 @@ flutter config --enable-windows-desktop
 | Оболочка Flutter-приложения | Собирается и запускается |
 | Бинарники ядер в bundle | CMake копирует `runner/resources/` → `{exe_dir}/resources/` |
 | Плагин `v2ray_box` для Windows | **Реализован** — proxy mode, `start_with_json`, credentials channel, системный прокси |
-| Connect / proxy mode | **Ещё нет** — нужны `desktop_core` + `SystemProxy` (см. backlog в `.cursor/tasks.md`) |
+| Connect / proxy mode | **Ещё нет** — нужны `desktop_core` + `SystemProxy` (см. backlog в `docs/agent/tasks.md`) |
 
 На Windows desktop используется **proxy mode** (`VpnMode.proxy`), как на Linux: аутентифицированные inbound только на `127.0.0.1`, без системного TUN VPN. **Connect** запускает xray/sing-box и при включённом `set-system-proxy` выставляет системный HTTP-прокси Windows.
 
@@ -120,7 +120,7 @@ build\windows\x64\runner\Debug\
 |---------|-------------------|---------|
 | `flutter run -d windows` падает на MSVC | Нет workload C++ в VS 2022 | Установите **«Разработка классических приложений на C++»** в Visual Studio Installer |
 | Нет устройства Windows | Desktop не включён | `flutter config --enable-windows-desktop` |
-| Connect не работает / `NotImplemented` | Плагин Windows — заглушка | Ожидаемо сейчас; см. `.cursor/tasks.md` |
+| Connect не работает / `NotImplemented` | Плагин Windows — заглушка | Ожидаемо сейчас; см. `docs/agent/tasks.md` |
 | Ядра не найдены после сборки | Пустой `runner/resources/` | Запустите `fetch_cores.sh` или ручную загрузку; пересоберите |
 | Ошибки geo-маршрутизации | Нет `geoip.dat` / `geosite.dat` | Как и ядра — положите в `runner/resources/` |
 

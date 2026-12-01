@@ -1,6 +1,6 @@
 # Project Tasks
 
-> Agent entrypoint: [AGENTS.md](AGENTS.md) · Architecture: [architecture.md](architecture.md)
+> Agent entrypoint: [root AGENTS.md](../../AGENTS.md) · Architecture: [architecture.md](architecture.md)
 
 **Priorities:** P0 (critical) → P1 (key differentiators) → P2 (advanced) → P3 (UX polish)
 
@@ -10,7 +10,7 @@
 
 ## Completed — core
 
-- [x] Project structure, `.cursorrules`, Riverpod UI
+- [x] Project structure, `AGENTS.md`, Riverpod UI
 - [x] `CredentialService` + secure SOCKS injection (`ConfigParser`)
 - [x] Local fork `packages/v2ray_box` with credential channel
 - [x] `scripts/fetch_cores.sh` (xray, sing-box, geo assets)
@@ -52,7 +52,7 @@
 
 ## Completed — P2 advanced security & routing (v0.8.0)
 
-> Agent split: [p2-agent-distribution.md](p2-agent-distribution.md) (#71) · Release notes: `docs/en/release_notes/v0.8.0.md`, `docs/ru/release_notes/v0.8.0.md` (#76)
+> Agent split: P2 (#71) · Release notes: `docs/en/release_notes/v0.8.0.md`, `docs/ru/release_notes/v0.8.0.md` (#76)
 
 - [x] **Multihop (Double VPN)** — chain model, hop picker, validation, docs (#75)
 - [x] **Advanced DNS** — DoH/DoT, custom resolvers, leak protection (TUN), leak test, desktop docs (#74)
@@ -61,7 +61,7 @@
 
 ## Completed — P3 UX, transparency & competitive edge
 
-> Agent split: [p3-agent-distribution.md](p3-agent-distribution.md) (#78)
+> Agent split: P3 (#78)
 
 - [x] **Minimal UI** — Home quick-picker (≤2 taps to connect), Advanced settings screen, system theme (#79)
 - [x] **Full localization (RU/EN)** — `flutter gen-l10n`, locale selector; secondary screens ARB sweep (Agent D, #83 follow-up) (#83)
@@ -120,11 +120,11 @@ Kill Switch and Split Tunneling depend on reliable platform plumbing first.
 
 ## P1 — Key differentiators (external feedback focus)
 
-> Agent split: [p1-agent-distribution.md](p1-agent-distribution.md) — Kill Switch → **Agent A** · Split Tunneling → **Agent B** · Obfuscation → **Agent C** · RioNexGate → **Agent D** (optional)
+> Agent split: Kill Switch → **Agent A** · Split Tunneling → **Agent B** · Obfuscation → **Agent C** · RioNexGate → **Agent D** (optional)
 
 ### Kill Switch
 
-> **Agent A** — [distribution plan](p1-agent-distribution.md#agent-a--kill-switch)
+> **Agent A** — Kill Switch
 
 > Block traffic when VPN/core drops unexpectedly — critical security feature.
 
@@ -140,9 +140,9 @@ Kill Switch and Split Tunneling depend on reliable platform plumbing first.
 
 ### Split Tunneling
 
-> **Agent B** — [distribution plan](p1-agent-distribution.md#agent-b--split-tunneling)
+> **Agent B** — Split Tunneling
 
-> Route selected apps through VPN; others direct. Requires strict isolation (see `.cursorrules`).
+> Route selected apps through VPN; others direct. Requires strict isolation (see root `AGENTS.md`).
 
 - [x] Model design — whitelist (only these via VPN) vs blacklist (all except these)
 - [x] Android — per-app via `VpnService.Builder.addAllowedApplication` / `addDisallowedApplication`
@@ -155,7 +155,7 @@ Kill Switch and Split Tunneling depend on reliable platform plumbing first.
 
 ### Traffic obfuscation (DPI bypass UX)
 
-> **Agent C** — [distribution plan](p1-agent-distribution.md#agent-c--censorship-resistance--obfuscation-ux) (includes censorship resistance below)
+> **Agent C** — Traffic obfuscation (includes censorship resistance below)
 
 > Protocols supported by cores, but no presets or wizard for censorship bypass. See **P1 — censorship resistance** below for RKN/TSPU-specific backlog.
 
@@ -169,7 +169,7 @@ Kill Switch and Split Tunneling depend on reliable platform plumbing first.
 
 ## P1 — RioNexGate panel integration (optional, client-only)
 
-> **Agent D** — [distribution plan](p1-agent-distribution.md#agent-d--rionexgate-panel-integration-optional)
+> **Agent D** — RioNexGate panel integration
 
 > **Goal:** RioNexTunnel stays a universal VPN client (manual links, any VLESS/VMess/Trojan server) while optionally pairing with [RioNexGate](https://github.com/RioTwWks/RioNexGate) for subscriptions, stats, and remote commands. Panel features must be **opt-in** — if the user never configures a panel, behavior is unchanged.
 >
@@ -282,7 +282,7 @@ Kill Switch and Split Tunneling depend on reliable platform plumbing first.
 
 ## P1 — censorship resistance (RKN/TSPU, client-only)
 
-> **Agent C** — [distribution plan](p1-agent-distribution.md#agent-c--censorship-resistance--obfuscation-ux)
+> **Agent C** — Censorship resistance
 
 > **Goal:** RioNexTunnel stays effective against modern Russian DPI (ТСПУ/РКН) in 2026 without sacrificing universality. Censorship-bypass features are **presets and fallbacks** on top of standard VLESS/VMess/Trojan — the client must still connect to any third-party server.
 >
@@ -389,7 +389,7 @@ Kill Switch and Split Tunneling depend on reliable platform plumbing first.
 
 ## P2 — Advanced security & routing
 
-> Agent split: [p2-agent-distribution.md](p2-agent-distribution.md) — Multihop → **Agent A** (#75) · Advanced DNS → **Agent B** (#74) · Custom Routing UI → **Agent C** (#73) · Cert pinning → **Agent D** (#72)
+> Agent split: P2 — Multihop → **Agent A** (#75) · Advanced DNS → **Agent B** (#74) · Custom Routing UI → **Agent C** (#73) · Cert pinning → **Agent D** (#72)
 
 ### Multihop (Double VPN / chains)
 
@@ -421,7 +421,7 @@ Kill Switch and Split Tunneling depend on reliable platform plumbing first.
 
 ## P3 — UX, transparency & competitive edge
 
-> Agent split: [p3-agent-distribution.md](p3-agent-distribution.md) (#78) — Minimal UI → **Agent A** (#79) · Localization → **Agent B** (#83) · Profiles → **Agent C** (#81) · Transparency & modes → **Agent D** (#80) · Windows browser + store → **Agent E** (#82)
+> Agent split: P3 (#78) — Minimal UI → **Agent A** (#79) · Localization → **Agent B** (#83) · Profiles → **Agent C** (#81) · Transparency & modes → **Agent D** (#80) · Windows browser + store → **Agent E** (#82)
 
 Avoid cluttered UI (PIA anti-pattern); advanced settings in a separate section.
 

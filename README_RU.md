@@ -42,7 +42,7 @@
 
 Полный индекс: [docs/README.md](docs/README.md) · English: [docs/en/README.md](docs/en/README.md)
 
-Для AI-агентов Cursor: [.cursor/AGENTS.md](.cursor/AGENTS.md)
+Для AI-агентов: [AGENTS.md](AGENTS.md)
 
 ---
 

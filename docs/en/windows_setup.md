@@ -26,7 +26,7 @@ flutter config --enable-windows-desktop
 | Flutter app shell | Builds and runs |
 | Core binaries in bundle | CMake copies `runner/resources/` → `{exe_dir}/resources/` |
 | `v2ray_box` Windows plugin | **Implemented** — proxy mode, `start_with_json`, credentials channel, system proxy |
-| Connect / proxy mode | **Not yet** — needs `desktop_core` + `SystemProxy` (see backlog in `.cursor/tasks.md`) |
+| Connect / proxy mode | **Not yet** — needs `desktop_core` + `SystemProxy` (see backlog in `docs/agent/tasks.md`) |
 
 Windows desktop uses **proxy mode** (`VpnMode.proxy`), same as Linux: authenticated local inbounds on `127.0.0.1` only, not a system TUN VPN. **Connect** starts xray/sing-box and sets the Windows system HTTP proxy when `set-system-proxy` is enabled in config options.
 

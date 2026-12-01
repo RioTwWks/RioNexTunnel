@@ -42,7 +42,7 @@ Built on Flutter for **Android, iOS, Windows, Linux, and macOS**.
 
 Full documentation index: [docs/README.md](docs/README.md) · Russian: [docs/ru/README.md](docs/ru/README.md)
 
-For Cursor AI agents: [.cursor/AGENTS.md](.cursor/AGENTS.md)
+For AI agents: [AGENTS.md](AGENTS.md)
 
 ---
 

@@ -45,7 +45,6 @@ Optional:
 
 - `secure_vpn_client/linux/runner/resources/{xray,sing-box,geoip.dat,geosite.dat}`
 - `secure_vpn_client/assets/binaries/**` (except `.gitkeep`)
-- `.cursor/mcp.json` (local MCP config)
 - Credentials, subscription URLs, API keys
 
 ## Adding a feature — suggested order
@@ -53,7 +52,7 @@ Optional:
 1. **Dart logic** — models → utils → service → provider → UI
 2. **Tests** — unit test in `test/` mirroring existing patterns
 3. **Native** (if needed) — `packages/v2ray_box/<platform>/`
-4. **Docs** — update `.cursor/troubleshooting.md` if new failure mode
+4. **Docs** — update `docs/agent/troubleshooting.md` if new failure mode
 5. **tasks.md** — mark completed or add backlog item
 
 ## Syncing v2ray_box fork
